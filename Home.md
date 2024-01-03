@@ -6,11 +6,4 @@ Genesis MC RPG is a Data Pack and Resource Pack that add new weapons, armors, sp
 > This wiki is under heavy work in progress.
 > Please excuse missing or incomplete pages.
 
-## Wiki Content
-
-- Mobs
-  - ...
-- Armor
-  - ...
-- Weapons
-  - ...
+If you want to know how to get start progressing through Genesis, you can read [[How to get Started]]!
