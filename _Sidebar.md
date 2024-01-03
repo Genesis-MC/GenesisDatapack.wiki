@@ -1,5 +1,5 @@
-### Genesis Minecraft RPG Data Pack
+## Genesis Minecraft RPG
 - [[Home]]
 
-### Weapons
-- [Iron Greatsword](Iron-Greatsword)
+**Weapons**
+- [[Iron Greatsword]]
